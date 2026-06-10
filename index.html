@@ -1,37 +1,58 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>My First Website</title>
+  <title>My First Game</title>
+
   <style>
     body {
-      font-family: Arial, sans-serif;
-      background: linear-gradient(to right, #4facfe, #00f2fe);
       text-align: center;
+      font-family: Arial;
+      background: linear-gradient(to right, #ff9966, #ff5e62);
       color: white;
-      margin-top: 100px;
+      margin-top: 120px;
     }
 
     h1 {
-      font-size: 50px;
+      font-size: 40px;
     }
 
-    p {
+    button {
+      padding: 15px 30px;
       font-size: 20px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
     }
 
-    .box {
-      background: rgba(0, 0, 0, 0.3);
-      padding: 20px;
-      border-radius: 15px;
-      display: inline-block;
+    .score {
+      font-size: 30px;
+      margin-top: 20px;
     }
   </style>
 </head>
 
 <body>
-  <div class="box">
-    <h1>Hello! 👋</h1>
-    <p>This is my first website on GitHub Pages.</p>
+
+  <h1>🎮 Click Game</h1>
+
+  <p>Click the button to increase score</p>
+
+  <div class="score">
+    Score: <span id="score">0</span>
   </div>
+
+  <br>
+
+  <button onclick="addScore()">CLICK ME</button>
+
+  <script>
+    let score = 0;
+
+    function addScore() {
+      score++;
+      document.getElementById("score").innerText = score;
+    }
+  </script>
+
 </body>
 </html>
